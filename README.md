@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ahmed Abobaker, frontend developer in Cairo](banner.png)
+![Ahmed Abobaker, frontend developer in Cairo](banner.gif)
 
 [Portfolio](https://ahmed-abobakr.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ahmed-abobaker-4705102a4) · [Email](mailto:ahmedabobakr.s114@gmail.com)
 
